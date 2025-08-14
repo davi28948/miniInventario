@@ -36,3 +36,5 @@ app.listen(PORT, () => {
   console.log(`🚀 Servidor escuchando en puerto ${PORT}`);
   console.log(`🔑 JWT_SECRET cargado: ${process.env.JWT_SECRET ? 'OK' : 'NO CARGADO'}`);
 });
+
+//hola a todos
